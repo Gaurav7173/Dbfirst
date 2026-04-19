@@ -1,0 +1,19 @@
+﻿@model DBfirst.Models.Student
+
+<h1>Delete</h1>
+
+<h3>Are you sure?</h3>
+
+<p>@Model.StudentName</p>
+<p>@Model.Age</p>
+<p>@Model.Gender</p>
+
+<form asp-action="Delete">
+
+<input type="hidden" asp-for="Id"/>
+
+<input type="submit" value="Delete"/>
+
+</form>
+
+<a asp-action="Index">Back</a>

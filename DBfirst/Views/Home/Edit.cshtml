@@ -1,0 +1,24 @@
+﻿@model DBfirst.Models.Student
+
+<h1>Edit</h1>
+
+<form asp-action="Edit">
+
+<input type="hidden" asp-for="Id"/>
+
+<label asp-for="StudentName"></label>
+<input asp-for="StudentName"/>
+
+<label asp-for="Age"></label>
+<input asp-for="Age"/>
+
+<label asp-for="Gender"></label>
+<input asp-for="Gender"/>
+
+<br/>
+
+<input type="submit" value="Save"/>
+
+</form>
+
+<a asp-action="Index">Back</a>
